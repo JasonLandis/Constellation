@@ -3,7 +3,7 @@
 
 **Google Play Store**: https://play.google.com/store/apps/details?id=com.JasonLandis.Constellation
 
-For any app-related issues, please contact support@jasonlandis.dev
+For any app-related issues, please contact jasonelandis@gmail.com
 
 # Constellation
 
